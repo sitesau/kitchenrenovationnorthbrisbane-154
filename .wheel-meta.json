@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1136,
+  "structure": "umbrella",
+  "slug": "kitchenrenovationnorthbrisbane-154",
+  "project": "kitchen-renovations-north-brisbane-planning-guide-200ae1081567b",
+  "parent_t1_ref": "kitchenrenovationnorthbrisbane-012",
+  "node_role": "buffer",
+  "money_target": "kitchenrenovationnorthbrisbane.com.au",
+  "primary_kw": "kitchen renovations north brisbane planning guide",
+  "intended_url": "https://aumedia.neocities.org/kitchen-renovations-north-brisbane-planning-guide-200ae1081567b/",
+  "tier": "T2",
+  "writeback_nonce": "10a999cb79420eb6",
+  "links": [
+    {
+      "target_url": "https://cloudsites-hub.pages.dev/sites-01/kitchen-renovations-north-brisbane/",
+      "anchor": "this page",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "generic"
+    }
+  ]
+}
